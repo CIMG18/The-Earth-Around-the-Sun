@@ -1,6 +1,6 @@
 # Asteroid Impact Probability
 
-Simulación del sistema **Sol–Tierra–Luna** usando gravitación N-cuerpos en C puro. El programa integra las órbitas de los tres cuerpos durante 10 años con el método Velocity Verlet y exporta las trayectorias a un CSV que se visualiza como animación 2D en Python.
+Simulación del sistema **Sol–Tierra–Luna** usando gravitación N-cuerpos. El programa integra las órbitas de los tres cuerpos durante 10 años con el método Velocity Verlet y exporta las trayectorias a un CSV que se visualiza como animación 2D en Python.
 
 ---
 

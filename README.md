@@ -69,14 +69,6 @@ La Luna usa velocidad de órbita circular (`v = √(G·M_tierra/r_luna)`) ya que
 
 ---
 
-## Cómo compilar y ejecutar
-
-### Requisitos
-
-- `gcc` (incluido en macOS con Xcode Command Line Tools)
-- `make`
-- Python: `pip install matplotlib pandas numpy`
-
 ### Compilar y simular
 
 ```bash
@@ -134,25 +126,6 @@ La animación `visualize_results.py` muestra dos paneles simultáneos:
 | **Derecho** — Referencial geocéntrico | Tierra fija en el origen, Luna orbitando a su alrededor |
 
 La estela de la Tierra se acumula desde el día 0, mostrando cuántas vueltas completas ha dado. La Luna usa una ventana deslizante de 60 días para mantener la imagen legible.
-
----
-
-## Parámetros configurables
-
-**En [`src/main.c`](src/main.c):**
-
-| Parámetro | Valor actual | Descripción |
-|---|---|---|
-| `N_YEARS` | 10 | Años de simulación |
-| `DT` | 86 400 s | Paso de tiempo (1 día) |
-
-**En [`visualize_results.py`](visualize_results.py):**
-
-| Parámetro | Valor actual | Descripción |
-|---|---|---|
-| `TRAIL_LEN` | 60 | Días de estela visible (Sol y Luna) |
-| `INTERVAL` | 20 ms | Tiempo entre frames (~50 fps) |
-| `STEP_SKIP` | 2 | Pasos del CSV por frame (velocidad de reproducción) |
 
 ---
 

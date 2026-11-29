@@ -1,6 +1,6 @@
-# Asteroid Impact Probability
+# The Earth Around the Sun
 
-Simulación del sistema **Sol–Tierra–Luna** usando gravitación N-cuerpos. El programa integra las órbitas de los tres cuerpos durante 10 años con el método Velocity Verlet y exporta las trayectorias a un CSV que se visualiza como animación 2D en Python.
+Simulación del sistema **Sol–Tierra–Luna** usando gravitación N-cuerpos en C puro. El programa integra las órbitas de los tres cuerpos durante 10 años con el método Velocity Verlet y exporta las trayectorias a un CSV que se visualiza como animación 2D en Python.
 
 ---
 
@@ -49,13 +49,23 @@ El promedio de aceleraciones en el paso de velocidad es lo que distingue a Veloc
 
 ### Condiciones iniciales
 
-Las velocidades orbitales se calculan analíticamente a partir de la condición de órbita circular `v = √(G·M/r)`:
+La Tierra parte desde el **perihelio** (punto más cercano al Sol) con la velocidad de órbita elíptica real. La velocidad en el perihelio se obtiene de la conservación del momento angular kepleriano:
+
+$$
+r_\text{peri} = a\,(1 - e) \qquad v_\text{peri} = \sqrt{\frac{G\,M_\odot\,(1+e)}{a\,(1-e)}}
+$$
+
+Con excentricidad `e = 0.0167` y semieje mayor `a = 1 UA`:
 
 | Cuerpo | Posición inicial | Velocidad inicial |
 |--------|-----------------|-------------------|
 | Sol    | (0, 0, 0) | (0, 0, 0) |
-| Tierra | (1.496×10¹¹ m, 0, 0) | (0, ~29 784 m/s, 0) |
+| Tierra | perihelio: (1.471×10¹¹ m, 0, 0) | (0, ~30 287 m/s, 0) |
 | Luna   | (Tierra + 3.844×10⁸ m, 0, 0) | (0, v_tierra + ~1 022 m/s, 0) |
+
+La diferencia entre perihelio (147.1 Mkm) y afelio (152.1 Mkm) es del 3.6% — físicamente correcta pero visualmente casi indistinguible de un círculo a escala solar, lo cual es coherente con la realidad.
+
+La Luna usa velocidad de órbita circular (`v = √(G·M_tierra/r_luna)`) ya que su excentricidad real (0.0549) no es el foco de esta simulación.
 
 ---
 

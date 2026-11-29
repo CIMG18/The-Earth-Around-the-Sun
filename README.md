@@ -3,6 +3,12 @@
 Simulación del sistema **Sol–Tierra–Luna** usando gravitación N-cuerpos en C puro. El programa integra las órbitas de los tres cuerpos durante 10 años con el método Velocity Verlet y exporta las trayectorias a un CSV que se visualiza como animación 2D en Python.
 
 ---
+## Información de Contacto
+- Autor: Christian Iván Morales González
+- Email: chrisimg06@gmail.com
+- Modelado y Simulación
+- Universidad Nacional Autónoma de México
+---
 
 ## Estructura del proyecto
 

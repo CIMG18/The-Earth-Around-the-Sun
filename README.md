@@ -1,3 +1,6 @@
+
+
+
 # The Earth Around the Sun
 
 Simulation of the **Sun–Earth–Moon** system using N-body gravitation in C. The program integrates the orbits of the three bodies over 10 years using the Velocity Verlet method and exports the trajectories to a CSV file that is visualized as a 2D animation in Python.
@@ -123,6 +126,8 @@ The energy conservation diagnostic verifies that the Velocity Verlet integrator 
 ---
 
 ## Visualization
+
+https://github.com/user-attachments/assets/8f6428a9-804e-49e3-95de-b5408d2c01aa
 
 The `visualize_results.py` animation shows two simultaneous panels:
 

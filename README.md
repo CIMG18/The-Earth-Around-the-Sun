@@ -127,7 +127,9 @@ The energy conservation diagnostic verifies that the Velocity Verlet integrator 
 
 ## Visualization
 
-https://github.com/user-attachments/assets/8f6428a9-804e-49e3-95de-b5408d2c01aa
+<img width="800" height="469" alt="animacion" src="https://github.com/user-attachments/assets/5e36058a-c220-4cd6-bb3e-113d130d8e37" />
+
+
 
 The `visualize_results.py` animation shows two simultaneous panels:
 

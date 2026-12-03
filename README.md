@@ -121,6 +121,9 @@ Simulating Sun-Earth-Moon system: 10 years (3650 steps of 1 day)...
 Data saved in data/trajectories.csv
 ```
 
+<img width="621" height="211" alt="Captura de pantalla 2026-12-02 a la(s) 8 44 02 p m" src="https://github.com/user-attachments/assets/a09d9f3b-d7f7-431c-9159-f602cf178b29" />
+
+
 The energy conservation diagnostic verifies that the Velocity Verlet integrator is working correctly — an error < 0.01% over 10 years of simulation confirms that the orbits are physically reliable.
 
 ---
